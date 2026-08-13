@@ -5,9 +5,9 @@ local config = wezterm.config_builder()
 
 local act = wezterm.action
 -- Visuals
-config.color_scheme = "Kanagawa Dragon (Gogh)"
-config.font = wezterm.font("FiraCode Nerd Font", { weight = "Medium" })
-config.font_size = 13
+config.color_scheme = "Black Metal (Bathory) (base16)"
+config.font = wezterm.font("Ubuntu Sans Mono", { weight = "Medium" })
+config.font_size = 16
 
 config.window_decorations = "RESIZE"
 config.default_cursor_style = "BlinkingBlock"
@@ -69,12 +69,12 @@ config.keys = {
   {
     key = "j",
     mods = "LEADER",
-    action = act.AdjustPaneSize { 'Up', 5 }
+    action = act.AdjustPaneSize { 'Down', 5 }
   },
   {
     key = "k",
     mods = "LEADER",
-    action = act.AdjustPaneSize { 'Down', 5 }
+    action = act.AdjustPaneSize { 'Up', 5 }
   },
   {
     key = "l",

@@ -1,16 +1,15 @@
 return {
   {
+    'marko-cerovac/material.nvim',
+    lazy = true,
+  },
+  {
     "metalelf0/base16-black-metal-scheme",
     lazy = true,
-    priority = 1000,
-    config = function()
-      vim.cmd.colorscheme("base16-black-metal-bathory")
-    end,
   },
   {
     "rebelot/kanagawa.nvim",
     lazy = false,
-    priority = 1000,
     init = function()
       require("kanagawa").setup({
         compile = true,
@@ -39,9 +38,6 @@ return {
         },
       })
     end,
-    config = function()
-      vim.cmd.colorscheme("kanagawa-dragon")
-    end,
   },
   {
     "sainnhe/everforest",
@@ -54,7 +50,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "kanagawa-dragon",
+      colorscheme = "material-darker",
     },
   },
 }
