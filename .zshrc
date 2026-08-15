@@ -128,3 +128,6 @@ eval "$(rbenv init - zsh)"
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
 export PATH="/opt/homebrew/opt/postgresql@17/bin:$PATH"
+
+# fzf completions
+source <(fzf --zsh)

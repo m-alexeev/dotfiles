@@ -5,6 +5,8 @@ CURRENT_DIR=$(pwd)
 TARGET_DIR=~/.config/
 IGNORED_FILES=("README.md" "setup.sh" "cleanup.sh" ".git" "." "..")
 
+FONTS=("https://github.com/canonical/ubuntu-sans-mono-fonts/releases/latesst/download/Ubuntu-Sans-Mono-fonts-v1.100.zip")
+
 is_ignored() {
   local file=$1
   for ignored in "${IGNORED_FILES[@]}"; do

@@ -11,7 +11,7 @@ $python\
 $character"""
 
 add_newline = false
-palette = "black_metal_bathory"
+palette = "material_darker"
 
 [os]
 disabled = false
@@ -194,3 +194,17 @@ grey2 = "#a6a69c"
 statusline1 = "#87a987"
 statusline2 = "#c5c9c5"
 statusline3 = "#e82424"
+
+[palettes.material_darker]
+foreground = "#eeffff"
+background = "#212121"
+black = "#2e3235"
+red = "#f07178"
+green = "#c3e88d"
+yellow = "#ffcb6b"
+blue = "#82aaff"
+purple = "#c792ea"
+cyan = "#89ddff"
+white = "#ffffff"
+orange = "#f78c6e"
+comment = "#546e7a"
