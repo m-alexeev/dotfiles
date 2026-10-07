@@ -73,7 +73,7 @@ success_symbol = '[](bold aqua)'
 error_symbol = '[](bold red)'
 
 [python]
-symbol = "🐍 "
+symbol = " "
 pyenv_version_name = true
 format = 'via [$symbol$virtualenv]($style) '
 style = "yellow"
