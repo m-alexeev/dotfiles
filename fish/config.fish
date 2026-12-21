@@ -41,6 +41,7 @@ fish_add_path --global --path --move $HOME/.cargo/bin $KREW_ROOT/bin $HOME/.loca
 if status is-interactive
     set -g fish_greeting
 
+    alias cat bat
     # Python
     alias p python3
     alias py3 python3

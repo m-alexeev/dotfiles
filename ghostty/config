@@ -1,0 +1,26 @@
+theme = Material Darker
+foreground = #b0bec5
+cursor-color = #ffcc00
+cursor-text = #212121
+selection-background = #404040
+selection-foreground = #eeffff
+
+background-opacity=0.8
+background-blur=20
+
+font-family = "Ubuntu Sans Mono"
+font-style = Medium
+font-style-bold = Bold
+font-style-italic = Medium Italic
+font-style-bold-italic = Bold Italic
+font-size = 16
+
+keybind = ctrl+super+h=goto_split:left
+keybind = ctrl+super+j=goto_split:down
+keybind = ctrl+super+k=goto_split:up
+keybind = ctrl+super+l=goto_split:right
+
+keybind = shift+super+h=new_split:left
+keybind = shift+super+j=new_split:down
+keybind = shift+super+k=new_split:up
+keybind = shift+super+l=new_split:right
