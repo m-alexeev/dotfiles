@@ -1,3 +1,4 @@
+# Theme
 theme = Material Darker
 foreground = #b0bec5
 cursor-color = #ffcc00
@@ -11,6 +12,12 @@ unfocused-split-opacity = 0.3
 background-blur=20
 macos-titlebar-style = transparent
 
+# Cursor
+cursor-style = block
+shell-integration-features = no-cursor
+
+
+# Fonts
 font-family = "Ubuntu Sans Mono"
 font-style = Medium
 font-style-bold = Bold
@@ -18,6 +25,7 @@ font-style-italic = Medium Italic
 font-style-bold-italic = Bold Italic
 font-size = 16
 
+# Bindings
 keybind = ctrl+super+h=goto_split:left
 keybind = ctrl+super+j=goto_split:down
 keybind = ctrl+super+k=goto_split:up
