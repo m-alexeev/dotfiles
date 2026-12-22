@@ -2,6 +2,11 @@ return {
   {
     'marko-cerovac/material.nvim',
     lazy = true,
+    opts = {
+      disable = {
+        background = true,
+      },
+    },
   },
   {
     "metalelf0/base16-black-metal-scheme",
